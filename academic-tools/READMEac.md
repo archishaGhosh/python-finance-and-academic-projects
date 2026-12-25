@@ -36,13 +36,39 @@ Future Improvements
 - Save academic records.
 - Validate credit hours and grade-point ranges.
 
-Skills Demonstrated
-
-- Mathematical reasoning
-- Python functions
-- Weighted average calculations
-- Numerical data processing
-- Problem-solving
-
-**Long-Term Goals**
+Long-Term Goals
 I plan to expand this calculator into a more comprehensive academic performance tracker that can manage multiple semesters, calculate cumulative GPA, and help students plan their academic goals.
+
+**2. Student Grade Management System**
+File: studentGradeManagementSystem.py
+
+Description: A Python program that tracks stock investments and calculates overall portfolio performance.
+
+The program accepts
+- Number of stocks owned
+- Stock ticker symbols
+- Number of shares per stock
+- Purchase price per share
+- Current price per share
+
+Features
+- Stores stock information using nested dictionaries
+- Calculates total investment and current portfolio value
+- Calculates total profit/loss and portfolio percentage return
+- Identifies the best-performing stock based on percentage return
+- Validates stock quantities and prices
+
+Python Concepts
+- Functions and return values
+- Nested dictionaries
+- For loops and iteration
+- Conditional statements
+- Input validation
+- Arithmetic operations and percentage calculations
+
+Future Improvements
+- Support fractional shares and decimal stock prices
+- Implement exception handling for invalid inputs
+- Retrieve real-time stock prices using financial APIs
+- Track portfolio performance over time
+
