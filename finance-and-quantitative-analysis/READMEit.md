@@ -70,6 +70,70 @@ Future Improvements
 - compare multiple investments
 - visualize investment risk and returns
 
+**3. Stock Portfolio Tracker**
+File: stockPortfolioTracker.py
+
+Description: A Python program that tracks stock investments and calculates overall portfolio performance.
+The program accepts:
+- Number of stocks owned
+- Stock ticker symbols
+- Number of shares per stock
+- Purchase price per share
+- Current price per share
+
+Features
+- Stores stock information using nested dictionaries
+- Calculates total investment and current portfolio value
+- Calculates total profit/loss and portfolio percentage return
+- Identifies the best-performing stock based on percentage return
+- Validates stock quantities and prices
+
+Python Concepts
+- Functions and return values
+- Nested dictionaries
+- For loops and iteration
+- Conditional statements
+- Input validation
+- Arithmetic operations and percentage calculations
+
+Future Improvements
+- Support fractional shares and decimal stock prices
+- Implement exception handling for invalid inputs
+- Retrieve real-time stock prices using financial APIs
+- Track portfolio performance over time
+
+**4. Stock Price Trend Analyzer**
+File: stockPriceTrendAnalyzer.py
+
+Description: A Python program that analyzes historical stock closing prices and identifies basic price trends.
+The program a:ccepts
+- Stock ticker symbol
+- Number of days to analyze
+- Daily stock closing prices entered manually
+
+Features
+- Stores daily closing prices using a list.
+- Calculates average, highest, and lowest stock prices.
+- Calculates overall percentage return.
+- Counts days with increasing and decreasing prices.
+- Classifies stock trends as bullish, bearish, or neutral.
+- Validates closing prices and the number of days entered.
+
+Python Concepts
+- Functions and return values
+- Lists and indexing
+- For loops and `range()`
+- Conditional statements
+- Arithmetic operations and percentage calculations
+- Input validation
+
+Future Improvements
+- Retrieve historical stock prices automatically using financial APIs.
+- Visualize price trends using charts.
+- Calculate moving averages and volatility.
+- Expand analysis using pandas and NumPy.
+
+
 **Long Term Goals**
 I plan to expand these projects as I develop my knowledge of statistics, probability and financial modeling.
 Future versions may include NumPy, pandas and Matplotlib to support more advanced and graphical investment analysis.
