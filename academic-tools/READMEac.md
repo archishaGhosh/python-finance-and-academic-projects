@@ -9,7 +9,6 @@ File:studentGPAcalculator.py
 
 Description
 A Python program that calculates a student's semester GPA using course grade points and credit hours.
-
 The program accepts:
 - Grade points for four courses
 - Credit hours for each course
@@ -42,5 +41,32 @@ I plan to expand this calculator into a more comprehensive academic performance 
 **2. Student Grade Management System**
 File: studentGradeManagementSystem.py
 
+Description: A menu-driven Python program that manages student grades and calculates basic classroom statistics.
+The program accepts:
+- Student names
+- Student grades
+- Menu selections for different operations
+
+Features
+- Adds and stores student records using a dictionary.
+- Displays student names and grades.
+- Calculates the class average.
+- Identifies the student with the highest grade.
+- Provides an interactive menu for navigating features.
+- Handles cases where no student records are available.
+
+Python Concepts
+- Functions and return values
+- Dictionaries and key-value pairs
+- While and for loops
+- Match-case statements
+- Conditional statements
+- Basic input validation
+
+Future Improvements
+- Add options to edit or delete student records.
+- Implement exception handling for invalid inputs.
+- Save and retrieve student records using files.
+- Support multiple grades per student.
 
 
