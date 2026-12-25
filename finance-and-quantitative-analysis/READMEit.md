@@ -1,4 +1,4 @@
-**Investment Analysis Tools**
+**Finance and Quantitative Analysis**
 
 **Overview**
 This folder contains Python projects exploring investment growth and financial risk assessment.
