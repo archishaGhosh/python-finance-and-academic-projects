@@ -1,4 +1,4 @@
-**Personal Finance Tools**
+**Financial Calculators and Utilities**
 
 **Overview**
 This folder contains four Python programs designed to explore personal finance calculations and financial decision-making.
@@ -7,8 +7,7 @@ I developed these projects to strengthen my understanding of Python fundamentals
 **1. Loan Credit Checker**
 File:loanCreditChecker.py
 
-Description
-A Python program that evaluates a hypothetical loan applicant using their credit score, annual income, monthly debt payments, and housing expenses.
+Description: A Python program that evaluates a hypothetical loan applicant using their credit score, annual income, monthly debt payments, and housing expenses.
 
 Features
 - Accepts financial information from users.
@@ -36,8 +35,7 @@ Note: This program uses simplified, self-defined eligibility rules and does not 
 **2. Loan Repayment Calculator**
 File: loanRepaymentCalculator.py
 
-Description
-A Python program that calculates fixed monthly payments for a loan using its principal, annual interest rate, and repayment duration.
+Description: A Python program that calculates fixed monthly payments for a loan using its principal, annual interest rate, and repayment duration.
 
 Features
 - Calculates monthly loan payments.
@@ -64,8 +62,7 @@ Future Improvements
 **3. Personal Finance Calculator**
 File: personalFinanceCalculator.py
 
-Description
-A Python program that calculates monthly expenses, savings, and savings rates based on user-provided financial information.
+Description: A Python program that calculates monthly expenses, savings, and savings rates based on user-provided financial information.
 
 Features
 - Accepts monthly income.
@@ -127,15 +124,42 @@ Future Improvements
 - Visualize progressive taxation.
 - Explore real-world tax calculations using verified tax rules.
 
-Skills Demonstrated
 
-- Financial mathematics
+**5. Bank Account Transaction Simulator**
+File: bankAccountTransactionSimulator.py
+
+Description: A Python-based banking simulator that allows users to perform basic financial transactions while ensuring proper input validation and error handling.
+
+Features
+- Deposit money into an account
+- Withdraw money with insufficient-funds protection
+- Check the current account balance
+- Validate user inputs and handle invalid transactions
+- Interactive menu for continuous transactions
+
+Python Concepts
 - Functions and return values
-- Conditional logic
-- Input validation
-- Mathematical problem-solving
-- Numerical calculations
-- Financial decision-making models
+- Exception handling (try, except, else)
+- Raising exceptions (raise ValueError)
+- Conditional statements and match-case
+- While loops
+- User input validation
+- Formatted strings (f-strings)
+
+How the program works
+1. The program initializes an account balance of $1,000.
+2. Users select an operation from the banking menu.
+3. The program validates transaction amounts.
+4. Valid transactions update the account balance.
+5. Invalid transactions display an error without changing
+   the balance.
+6. The program continues until the user chooses to exit.
+
+Future Improvements
+- Support multiple bank accounts
+- Add transaction history
+- Implement account authentication
+- Save account balances using file handling
 
 **Long-Term Goals**
 I plan to expand these programs by introducing data storage, improved input validation, financial visualizations, and more advanced financial modeling techniques.
