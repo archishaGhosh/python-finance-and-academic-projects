@@ -3,26 +3,32 @@ def menu():
     print("2. View Students")
     print("3. Class Average")
     print("4. Highest Grade")
-    print("5. Exit")
+    print("5. Update Grade")
+    print("6. Exit.")
 
-menu()
 
 #add new student to the system
 students = {}
 def addStudent():
-    name = input("Student name: ").strip().capitalize()
-    grade = float(input("Grade: "))
+    try:
+        name = input("Student name: ").strip().title()
 
-    if name in students:
-        print("Student already exists. Try again.")
-        return
-    if grade < 0 or grade > 100:
-        print("Grade must be 0-100. Try again.")
-        return
+        if name in students:
+            print("Student already exists. Try again.")
+            return
+        try:
+            grade = float(input("Grade: "))
+            if grade < 0 or grade > 100:
+                print("Grade must be 0-100. Try again.")
+                return
+        except ValueError:
+            print("invalid grade. Must be a number.")
+        else:
+            students[name] = grade
+            print("Student successfully added")
+    except ValueError:
+        print("Invalid name or grade. Try again")
 
-
-    students[name] = grade
-    print(f"Student added!")
 
 #
 def viewStudents():
@@ -55,12 +61,31 @@ def highestGrade():
         else:
             continue
     if high is not None:
-        print(f"Highest Grade: {bestStudent} {high}")
+        print(f"Highest Grade: {bestStudent} {high:.2f}")
     else:
         print(f"No students available.")
 
 
+def updateGrade():
+    name = input("Enter student name to update grade: ").strip().title()
+    if name not in students:
+        print("Student not found.")
+        return
+    
+    try:
+        newGrade = float(input("Enter new grade: "))
+        if newGrade < 0 or newGrade > 100:
+            raise ValueError("Grade must be 0-100.")
+    except ValueError:
+            print("Invalid grade. Must be a number")
+    else:
+        students[name] = newGrade
+        print(f"Grade updated for {name}.")
+   
+
+
 while True:
+    print()
     menu()
     user = input("Choose option: ").strip()
     match user:
@@ -73,10 +98,12 @@ while True:
         case "4":
             highestGrade()
         case "5":
+            updateGrade()
+        case "6":
             print("Goodbye!")
             exit()
         case _:
-            print("Invalid input. Choose from 1-5 only.")
+            print("Invalid input. Choose from 1-6 only.")
             menu()
 
 
