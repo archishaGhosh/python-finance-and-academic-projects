@@ -35,38 +35,41 @@ Future Improvements
 - Save academic records.
 - Validate credit hours and grade-point ranges.
 
-Long-Term Goals
-I plan to expand this calculator into a more comprehensive academic performance tracker that can manage multiple semesters, calculate cumulative GPA, and help students plan their academic goals.
+
 
 **2. Student Grade Management System**
 File: studentGradeManagementSystem.py
 
-Description: A menu-driven Python program that manages student grades and calculates basic classroom statistics.
+Description: A Python program that manages student grades, calculates class averages, and tracks academic performance.
 The program accepts:
 - Student names
-- Student grades
+- Student grades (0–100)
 - Menu selections for different operations
+- Updated grades for existing students
 
 Features
-- Adds and stores student records using a dictionary.
-- Displays student names and grades.
-- Calculates the class average.
-- Identifies the student with the highest grade.
-- Provides an interactive menu for navigating features.
-- Handles cases where no student records are available.
+- Add and store student records
+- View all students and their grades
+- Calculate the class average
+- Identify the student with the highest grade
+- Update existing student grades
+- Prevent duplicate student entries
+- Handle invalid numerical inputs and grades outside 0–100
 
 Python Concepts
-- Functions and return values
-- Dictionaries and key-value pairs
-- While and for loops
-- Match-case statements
+- Functions
+- Dictionaries
+- While loops
 - Conditional statements
-- Basic input validation
+- Match-case statements
+- Exception handling (try, except, else)
+- Input validation
+- Formatted strings (f-strings)
 
 Future Improvements
-- Add options to edit or delete student records.
-- Implement exception handling for invalid inputs.
-- Save and retrieve student records using files.
-- Support multiple grades per student.
+- Save student records using file handling
+- Support multiple courses per student
+- Calculate letter grades and GPA
+- Add student search and removal functionality
 
 
